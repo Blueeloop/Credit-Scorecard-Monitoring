@@ -1,0 +1,143 @@
+{
+  "oot_cutoff_date": "2025-01-01",
+  "samples": [
+    {
+      "sample": "development",
+      "n": 6456,
+      "default_rate": 0.1836,
+      "auc": 0.6857,
+      "gini": 0.3715,
+      "ks": 0.2691,
+      "avg_score": 534.16
+    },
+    {
+      "sample": "validation",
+      "n": 1614,
+      "default_rate": 0.1698,
+      "auc": 0.6793,
+      "gini": 0.3586,
+      "ks": 0.2833,
+      "avg_score": 533.66
+    },
+    {
+      "sample": "out_of_time",
+      "n": 3930,
+      "default_rate": 0.1807,
+      "auc": 0.656,
+      "gini": 0.312,
+      "ks": 0.2463,
+      "avg_score": 529.99
+    }
+  ],
+  "recommended_cutoff": 580,
+  "cutoff_note": "Selected on validation as highest approval rate with bad_rate_approved <= 12%; confirm with business risk appetite.",
+  "top_iv_features": [
+    {
+      "feature": "employment_type",
+      "total_iv": 0.1361545211569418
+    },
+    {
+      "feature": "bureau_score",
+      "total_iv": 0.11686833394752424
+    },
+    {
+      "feature": "home_status",
+      "total_iv": 0.05597729984177964
+    },
+    {
+      "feature": "credit_utilization_pct",
+      "total_iv": 0.03761566037490623
+    },
+    {
+      "feature": "loan_purpose",
+      "total_iv": 0.020291863706822264
+    },
+    {
+      "feature": "monthly_income",
+      "total_iv": 0.019885775562085477
+    },
+    {
+      "feature": "loan_term_months",
+      "total_iv": 0.018691822568086804
+    },
+    {
+      "feature": "delinq_12m",
+      "total_iv": 0.01480880335499363
+    }
+  ],
+  "psi": [
+    {
+      "feature": "employment_type",
+      "psi": 0.1081,
+      "status": "amber"
+    },
+    {
+      "feature": "model_score",
+      "psi": 0.0442,
+      "status": "green"
+    },
+    {
+      "feature": "credit_utilization_pct",
+      "psi": 0.0393,
+      "status": "green"
+    },
+    {
+      "feature": "age",
+      "psi": 0.0046,
+      "status": "green"
+    },
+    {
+      "feature": "bureau_score",
+      "psi": 0.0033,
+      "status": "green"
+    },
+    {
+      "feature": "monthly_income",
+      "psi": 0.0024,
+      "status": "green"
+    },
+    {
+      "feature": "loan_amount",
+      "psi": 0.0023,
+      "status": "green"
+    },
+    {
+      "feature": "loan_term_months",
+      "psi": 0.0013,
+      "status": "green"
+    },
+    {
+      "feature": "loan_purpose",
+      "psi": 0.0009,
+      "status": "green"
+    },
+    {
+      "feature": "debt_to_income_pct",
+      "psi": 0.0008,
+      "status": "green"
+    },
+    {
+      "feature": "home_status",
+      "psi": 0.0002,
+      "status": "green"
+    },
+    {
+      "feature": "delinq_12m",
+      "psi": 0.0,
+      "status": "green"
+    }
+  ],
+  "score_scaling": {
+    "base_score": 600,
+    "base_odds_good_bad": 50,
+    "pdo": 20,
+    "factor": 28.8539,
+    "offset": 487.1229
+  },
+  "notes": [
+    "Synthetic loan data (seed=20261204) for demonstration; not real credit decisions.",
+    "WOE bins merged iteratively for monotonicity; IV used for feature screening.",
+    "Out-of-time (OOT) validation uses applications from 2025-01-01 onward.",
+    "PSI is a monitoring signal; green<0.1, amber 0.1-0.25, red>=0.25 (rule-of-thumb)."
+  ]
+}

@@ -1,0 +1,13 @@
+feature,psi,status
+employment_type,0.1081,amber
+model_score,0.0442,green
+credit_utilization_pct,0.0393,green
+age,0.0046,green
+bureau_score,0.0033,green
+monthly_income,0.0024,green
+loan_amount,0.0023,green
+loan_term_months,0.0013,green
+loan_purpose,0.0009,green
+debt_to_income_pct,0.0008,green
+home_status,0.0002,green
+delinq_12m,0.0,green

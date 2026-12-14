@@ -1,0 +1,4 @@
+sample,n,default_rate,auc,gini,ks,avg_score
+development,6456,0.1836,0.6857,0.3715,0.2691,534.16
+validation,1614,0.1698,0.6793,0.3586,0.2833,533.66
+out_of_time,3930,0.1807,0.656,0.312,0.2463,529.99
